@@ -1,0 +1,33 @@
+---
+import '../styles/global.css';
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+const {
+  title = 'First Source Welding | Custom Ironwork & Metal Fabrication — Waller & Houston, TX',
+  description = 'Residential and commercial wrought-iron gates, custom metal fences, stair and balcony railings, structural metal fabrication, and mobile/shop welding in Waller & Greater Houston Metro, TX. Hablamos Español.',
+} = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#0b0c0e" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-[#0b0c0e] text-zinc-100 selection:bg-[#e87a24]/30 selection:text-amber-100">
+    <slot />
+  </body>
+</html>

@@ -1,0 +1,99 @@
+@import "tailwindcss";
+
+:root {
+  --ease-craft: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-micro: 160ms;
+  --dur-ui: 280ms;
+  --dur-reveal: 600ms;
+  --bg-forge: #0b0c0e;
+  --bg-steel: #121418;
+  --bg-panel: #171a20;
+  --accent-arc: #e87a24;
+  --accent-glow: #f59e0b;
+}
+
+@layer base {
+  html {
+    background-color: var(--bg-forge);
+    color: #f4f4f5;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: var(--bg-forge);
+    min-height: 100vh;
+  }
+
+  section[id] {
+    scroll-margin-top: 5.5rem;
+  }
+}
+
+.font-display {
+  font-family: 'Space Grotesk', system-ui, sans-serif;
+}
+
+.font-mono-spec {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Subtle architectural drafting grid */
+.forge-grid {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+/* Custom range slider for forged-steel feel */
+input[type='range'].steel-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 6px;
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.12);
+  outline: none;
+}
+
+input[type='range'].steel-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 22px;
+  height: 22px;
+  border-radius: 9999px;
+  background: #e87a24;
+  border: 2px solid #0b0c0e;
+  box-shadow: 0 0 0 2px rgba(232, 122, 36, 0.35);
+  cursor: pointer;
+  transition: transform var(--dur-micro) var(--ease-craft), background-color var(--dur-micro) var(--ease-craft);
+}
+
+input[type='range'].steel-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.1);
+  background: #f59e0b;
+}
+
+input[type='range'].steel-slider::-moz-range-thumb {
+  width: 22px;
+  height: 22px;
+  border-radius: 9999px;
+  background: #e87a24;
+  border: 2px solid #0b0c0e;
+  box-shadow: 0 0 0 2px rgba(232, 122, 36, 0.35);
+  cursor: pointer;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
