@@ -1,0 +1,1183 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>First Source Welding — Bespoke Ironwork &amp; Custom Fabrication | Waller &amp; Greater Houston, TX</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">
+/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'surface': '#0E0F11',
+        'on-surface': '#F3F4F6',
+        'surface-elevated': '#16181C',
+        'on-surface-elevated': '#F3F4F6',
+        'surface-card': '#1C1F24',
+        'on-surface-card': '#E5E7EB',
+        'surface-muted': '#242830',
+        'on-surface-muted': '#9CA3AF',
+        'primary': '#D97724',
+        'on-primary': '#0E0F11',
+        'amber-bright': '#F59E0B',
+        'on-amber-bright': '#0E0F11',
+        'forged-copper': '#B45309',
+        'on-forged-copper': '#FFFFFF',
+        'steel-hairline': '#2A2D34',
+        'steel-muted': '#9CA3AF',
+        'steel-subtle': '#6B7280',
+        'scrim': '#0E0F11',
+        'success': '#22C55E',
+        'on-success': '#0E0F11',
+        'error': '#EF4444',
+        'on-error': '#1C1C1C',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        '2xl': '48px',
+        '3xl': '64px',
+        'section': '96px',
+        'gutter': '80px',
+      },
+      fontFamily: {
+        'display': ['"Libre Bodoni"', 'sans-serif'],
+        'headline': ['"Libre Bodoni"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-xl': ['64px', { lineHeight: '70px', letterSpacing: '-1.2px', fontWeight: '700' }],
+        'display-xl-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0.5px', fontWeight: '500' }],
+        'mono-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'card-hover': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-hover': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'card-hover': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') tailwind.config = globalThis.tailwind.config;
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Bodoni:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    input[type="range"] {
+      accent-color: #D97724;
+    }
+  </style>
+
+  <style id="scroll-reveal-styles">
+    html { scroll-behavior: smooth; }
+    .reveal-ready [data-reveal] {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal-ready [data-reveal].is-revealed {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .reveal-ready [data-reveal] {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+
+</head>
+<body class="min-h-screen bg-surface text-on-surface font-body antialiased overflow-x-hidden">
+
+  <!-- 1. STICKY TOP HEADER -->
+  <header class="sticky top-0 z-50 bg-surface border-b border-steel-hairline">
+    <div class="max-w-7xl mx-auto px-lg md:px-gutter py-md flex items-center justify-between gap-lg">
+      <!-- Brand Wordmark & Emblem -->
+      <a href="#top" class="flex items-center gap-md shrink-0 group focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary rounded-sm">
+        <svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true" class="shrink-0">
+          <rect x="2" y="2" width="32" height="32" rx="2" stroke="#D97724" stroke-width="1.5" />
+          <path d="M10 26V10H26" stroke="#F3F4F6" stroke-width="2" />
+          <path d="M10 18H21" stroke="#D97724" stroke-width="2" />
+          <circle cx="25" cy="25" r="2.5" fill="#F59E0B" />
+        </svg>
+        <div class="flex flex-col">
+          <span data-design-text-token="title-md" class="font-headline text-title-md text-on-surface tracking-wide whitespace-nowrap">First Source Welding</span>
+          <span data-design-text-token="label-sm" data-i18n="brandSub" class="font-mono text-label-sm text-amber-bright uppercase whitespace-nowrap">Waller, TX</span>
+        </div>
+      </a>
+
+      <!-- Primary Anchor Links -->
+      <nav aria-label="Primary" class="hidden md:flex items-center gap-xl">
+        <a href="#services" data-i18n="navServices" data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface-muted hover:text-on-surface transition-colors duration-state-change whitespace-nowrap">Services</a>
+        <a href="#estimator" data-i18n="navEstimator" data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface-muted hover:text-on-surface transition-colors duration-state-change whitespace-nowrap">Estimator</a>
+        <a href="#process" data-i18n="navProcess" data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface-muted hover:text-on-surface transition-colors duration-state-change whitespace-nowrap">Process</a>
+        <a href="#contact" data-i18n="navContact" data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface-muted hover:text-on-surface transition-colors duration-state-change whitespace-nowrap">Contact</a>
+      </nav>
+
+      <!-- Language Toggle + Click-to-Call -->
+      <div class="flex items-center gap-md shrink-0">
+        <div role="group" aria-label="Language selector" class="inline-flex items-center rounded-full border border-steel-hairline bg-surface-elevated p-xs">
+          <button
+            type="button"
+            id="lang-en-btn"
+            data-lang="en"
+            class="px-md py-xs rounded-full font-mono text-label-sm bg-primary text-on-primary transition-colors duration-state-change whitespace-nowrap"
+          >EN</button>
+          <button
+            type="button"
+            id="lang-es-btn"
+            data-lang="es"
+            class="px-md py-xs rounded-full font-mono text-label-sm text-on-surface-muted hover:text-on-surface transition-colors duration-state-change whitespace-nowrap"
+          >ES</button>
+        </div>
+
+        <a
+          href="tel:+17138053909"
+          data-component-id="button-with-icon"
+          data-component-type="button"
+          data-component-variant="with-icon"
+          class="inline-flex items-center justify-center gap-sm px-lg py-sm rounded border border-forged-copper bg-surface-elevated text-on-surface font-body text-label-lg hover:bg-primary hover:text-on-primary hover:border-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary transition-colors duration-state-change ease-state-change whitespace-nowrap"
+        >
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+          <span data-design-text-token="label-lg" class="tabular-nums">(713) 805-3909</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- 2. FULL-BLEED DARK-SCRIM HERO -->
+    <section class="relative min-h-[680px] flex items-center border-b border-steel-hairline overflow-hidden">
+      <img
+        src="./images/hero_welding_sparks.jpg"
+        alt="Master welder creating molten-amber sparks in the First Source Welding fabrication shop"
+        class="absolute inset-0 w-full h-full object-cover object-center"
+      >
+      <!-- Rich dark gradient scrim for crisp editorial legibility -->
+      <div class="absolute inset-0 bg-gradient-to-r from-scrim via-scrim/90 to-scrim/40" aria-hidden="true"></div>
+      <div class="absolute inset-0 bg-gradient-to-t from-scrim via-transparent to-scrim/40" aria-hidden="true"></div>
+
+      <div class="relative z-10 max-w-7xl mx-auto w-full px-lg md:px-gutter py-section">
+        <div class="max-w-2xl flex flex-col items-start gap-lg">
+          <div class="inline-flex items-center gap-sm px-md py-xs rounded-full border border-forged-copper bg-surface-elevated/90">
+            <span class="material-symbols-outlined text-label-lg text-amber-bright" aria-hidden="true">location_on</span>
+            <span data-i18n="heroBadge" data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-on-surface">Waller &amp; Greater Houston, TX</span>
+          </div>
+
+          <h1 data-i18n="heroHeadline" data-design-text-token="display-xl" class="font-headline text-display-xl-mobile md:text-display-xl text-on-surface text-balance">
+            Forged Ironwork &amp; Custom Steel Fabrication
+          </h1>
+
+          <p data-i18n="heroSubheadline" data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-card max-w-prose text-pretty">
+            Bespoke wrought-iron estate gates, architectural railings, perimeter fencing, and structural steel built to endure for Waller and Greater Houston properties.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-md pt-sm">
+            <a
+              href="#contact"
+              data-component-id="button-primary"
+              data-component-type="button"
+              data-component-variant="primary"
+              class="inline-flex items-center justify-center gap-sm px-xl py-md rounded bg-primary text-on-primary font-body text-label-lg hover:bg-amber-bright focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-bright transition-colors duration-state-change ease-state-change whitespace-nowrap"
+            >
+              <span data-i18n="heroCtaPrimary" data-design-text-token="label-lg">Request a Free Quote</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+
+            <a
+              href="#estimator"
+              data-component-id="button-secondary"
+              data-component-type="button"
+              data-component-variant="secondary"
+              class="inline-flex items-center justify-center gap-sm px-xl py-md rounded border border-steel-hairline bg-surface-elevated/90 text-on-surface font-body text-label-lg hover:border-primary hover:text-amber-bright focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary transition-colors duration-state-change ease-state-change whitespace-nowrap"
+            >
+              <span data-i18n="heroCtaSecondary" data-design-text-token="label-lg">Estimate Your Project</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SERVICES GALLERY (ALL 6 CORE SERVICES) -->
+    <section id="services" class="bg-surface-elevated border-b border-steel-hairline py-section">
+      <div class="max-w-7xl mx-auto px-lg md:px-gutter flex flex-col gap-2xl">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-lg border-b border-steel-hairline pb-xl">
+          <div class="flex flex-col gap-sm max-w-2xl">
+            <span data-i18n="servicesEyebrow" data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-amber-bright">Fabrication &amp; Welding Capabilities</span>
+            <h2 data-i18n="servicesTitle" data-design-text-token="display-lg" class="font-headline text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
+              Architectural Metalwork Built for Texas
+            </h2>
+          </div>
+          <p data-i18n="servicesIntro" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted max-w-md text-pretty">
+            Serving homeowners, ranches, and commercial property owners across Waller and the Greater Houston Metro.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-xl items-stretch">
+          <!-- Service 1: Custom Wrought-Iron Gates -->
+          <article
+            data-component-id="card-elevated"
+            data-component-type="card"
+            data-component-variant="elevated"
+            class="group h-full rounded border border-steel-hairline bg-surface overflow-hidden flex flex-col hover:border-primary transition-[transform,border-color] duration-card-hover ease-card-hover hover:-translate-y-1"
+          >
+            <div class="relative aspect-[4/3] overflow-hidden bg-surface-card">
+              <img src="./images/service_gates.jpg" alt="Custom wrought-iron estate and ranch driveway gate" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-card-hover ease-card-hover">
+              <div class="absolute inset-0 bg-gradient-to-t from-surface via-surface/30 to-transparent" aria-hidden="true"></div>
+            </div>
+            <div class="p-lg flex flex-col gap-sm flex-1 justify-between">
+              <div class="flex flex-col gap-xs">
+                <span data-i18n="svc1Tag" data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-amber-bright">Estate &amp; Ranch</span>
+                <h3 data-i18n="svc1Title" data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Custom Wrought-Iron Gates</h3>
+                <p data-i18n="svc1Desc" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted text-pretty">
+                  Estate, ranch, and residential driveway gates engineered for structural rigidity, clean geometry, and lasting curb presence.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Service 2: Custom Metal Fences -->
+          <article
+            data-component-id="card-elevated"
+            data-component-type="card"
+            data-component-variant="elevated"
+            class="group h-full rounded border border-steel-hairline bg-surface overflow-hidden flex flex-col hover:border-primary transition-[transform,border-color] duration-card-hover ease-card-hover hover:-translate-y-1"
+          >
+            <div class="relative aspect-[4/3] overflow-hidden bg-surface-card">
+              <img src="./images/service_fences.jpg" alt="Custom black architectural wrought-iron perimeter fence" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-card-hover ease-card-hover">
+              <div class="absolute inset-0 bg-gradient-to-t from-surface via-surface/30 to-transparent" aria-hidden="true"></div>
+            </div>
+            <div class="p-lg flex flex-col gap-sm flex-1 justify-between">
+              <div class="flex flex-col gap-xs">
+                <span data-i18n="svc2Tag" data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-amber-bright">Perimeter &amp; Security</span>
+                <h3 data-i18n="svc2Title" data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Custom Metal Fences</h3>
+                <p data-i18n="svc2Desc" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted text-pretty">
+                  Perimeter, architectural, and security iron fencing tailored to property grade lines, masonry columns, and site layout.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Service 3: Stair & Balcony Railings -->
+          <article
+            data-component-id="card-elevated"
+            data-component-type="card"
+            data-component-variant="elevated"
+            class="group h-full rounded border border-steel-hairline bg-surface overflow-hidden flex flex-col hover:border-primary transition-[transform,border-color] duration-card-hover ease-card-hover hover:-translate-y-1"
+          >
+            <div class="relative aspect-[4/3] overflow-hidden bg-surface-card">
+              <img src="./images/service_railings.jpg" alt="Custom architectural steel stair and balcony railing" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-card-hover ease-card-hover">
+              <div class="absolute inset-0 bg-gradient-to-t from-surface via-surface/30 to-transparent" aria-hidden="true"></div>
+            </div>
+            <div class="p-lg flex flex-col gap-sm flex-1 justify-between">
+              <div class="flex flex-col gap-xs">
+                <span data-i18n="svc3Tag" data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-amber-bright">Interior &amp; Exterior</span>
+                <h3 data-i18n="svc3Title" data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Stair &amp; Balcony Railings</h3>
+                <p data-i18n="svc3Desc" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted text-pretty">
+                  Precision interior and exterior architectural metalwork with seamless mitered joints, forged pickets, and clean sightlines.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Service 4: Structural & Commercial Steel Fabrication -->
+          <article
+            data-component-id="card-elevated"
+            data-component-type="card"
+            data-component-variant="elevated"
+            class="group h-full rounded border border-steel-hairline bg-surface overflow-hidden flex flex-col hover:border-primary transition-[transform,border-color] duration-card-hover ease-card-hover hover:-translate-y-1"
+          >
+            <div class="relative aspect-[4/3] overflow-hidden bg-surface-card">
+              <img src="./images/service_structural.jpg" alt="Commercial structural steel beams and mezzanine fabrication" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-card-hover ease-card-hover">
+              <div class="absolute inset-0 bg-gradient-to-t from-surface via-surface/30 to-transparent" aria-hidden="true"></div>
+            </div>
+            <div class="p-lg flex flex-col gap-sm flex-1 justify-between">
+              <div class="flex flex-col gap-xs">
+                <span data-i18n="svc4Tag" data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-amber-bright">Commercial Steel</span>
+                <h3 data-i18n="svc4Title" data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Structural &amp; Commercial Steel</h3>
+                <p data-i18n="svc4Desc" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted text-pretty">
+                  Heavy structural beams, commercial stairs, mezzanines, and custom steel frames fabricated to exact project specifications.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Service 5: Residential & Commercial Ironwork -->
+          <article
+            data-component-id="card-elevated"
+            data-component-type="card"
+            data-component-variant="elevated"
+            class="group h-full rounded border border-steel-hairline bg-surface overflow-hidden flex flex-col hover:border-primary transition-[transform,border-color] duration-card-hover ease-card-hover hover:-translate-y-1"
+          >
+            <div class="relative aspect-[4/3] overflow-hidden bg-surface-card">
+              <img src="./images/service_ironwork.jpg" alt="Bespoke steel-framed glass doors and welded architectural pergola" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-card-hover ease-card-hover">
+              <div class="absolute inset-0 bg-gradient-to-t from-surface via-surface/30 to-transparent" aria-hidden="true"></div>
+            </div>
+            <div class="p-lg flex flex-col gap-sm flex-1 justify-between">
+              <div class="flex flex-col gap-xs">
+                <span data-i18n="svc5Tag" data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-amber-bright">Architectural Iron</span>
+                <h3 data-i18n="svc5Title" data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Residential &amp; Commercial Ironwork</h3>
+                <p data-i18n="svc5Desc" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted text-pretty">
+                  Bespoke steel doors, welded pergolas, entry canopies, and custom architectural ironwork designed around your elevation.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Service 6: Mobile & Shop Welding -->
+          <article
+            data-component-id="card-elevated"
+            data-component-type="card"
+            data-component-variant="elevated"
+            class="group h-full rounded border border-steel-hairline bg-surface overflow-hidden flex flex-col hover:border-primary transition-[transform,border-color] duration-card-hover ease-card-hover hover:-translate-y-1"
+          >
+            <div class="relative aspect-[4/3] overflow-hidden bg-surface-card">
+              <img src="./images/service_mobile_welding.jpg" alt="Precision TIG and MIG welding in shop and mobile field service" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-card-hover ease-card-hover">
+              <div class="absolute inset-0 bg-gradient-to-t from-surface via-surface/30 to-transparent" aria-hidden="true"></div>
+            </div>
+            <div class="p-lg flex flex-col gap-sm flex-1 justify-between">
+              <div class="flex flex-col gap-xs">
+                <span data-i18n="svc6Tag" data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-amber-bright">Field &amp; Shop Craft</span>
+                <h3 data-i18n="svc6Title" data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Mobile &amp; Shop Welding</h3>
+                <p data-i18n="svc6Desc" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted text-pretty">
+                  On-site mobile field welding and precision shop fabrication across Waller and the Greater Houston Metro area.
+                </p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. INTERACTIVE CUSTOM PROJECT ESTIMATOR -->
+    <section id="estimator" class="bg-surface border-b border-steel-hairline py-section">
+      <div class="max-w-7xl mx-auto px-lg md:px-gutter">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-2xl items-start">
+          <!-- Left Column: Controls -->
+          <div class="lg:col-span-7 flex flex-col gap-xl">
+            <div class="flex flex-col gap-sm">
+              <span data-i18n="estEyebrow" data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-amber-bright">Project Planning</span>
+              <h2 data-i18n="estTitle" data-design-text-token="display-lg" class="font-headline text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
+                Custom Project Estimator
+              </h2>
+              <p data-i18n="estSubtitle" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted max-w-prose text-pretty">
+                Select your project type, scope, and finish to preview a ballpark investment range before scheduling your on-site measurement.
+              </p>
+            </div>
+
+            <!-- Project Type Selector -->
+            <div class="flex flex-col gap-sm">
+              <span data-i18n="estTypeLabel" data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface">1. Project Type</span>
+              <div class="grid grid-cols-2 gap-md" id="estimator-type-grid">
+                <button
+                  type="button"
+                  data-project-type="Custom Gate"
+                  class="est-type-btn text-left p-md rounded border border-primary bg-surface-card text-on-surface transition-colors duration-state-change"
+                >
+                  <span data-i18n="estOptGate" data-design-text-token="title-md" class="block font-body text-title-md">Custom Gate</span>
+                  <span data-i18n="estOptGateSub" data-design-text-token="body-sm" class="block font-body text-body-sm text-on-surface-muted">Estate &amp; driveway</span>
+                </button>
+                <button
+                  type="button"
+                  data-project-type="Metal Fence"
+                  class="est-type-btn text-left p-md rounded border border-steel-hairline bg-surface-elevated text-on-surface hover:border-primary transition-colors duration-state-change"
+                >
+                  <span data-i18n="estOptFence" data-design-text-token="title-md" class="block font-body text-title-md">Metal Fence</span>
+                  <span data-i18n="estOptFenceSub" data-design-text-token="body-sm" class="block font-body text-body-sm text-on-surface-muted">Perimeter &amp; security</span>
+                </button>
+                <button
+                  type="button"
+                  data-project-type="Stair / Balcony Railing"
+                  class="est-type-btn text-left p-md rounded border border-steel-hairline bg-surface-elevated text-on-surface hover:border-primary transition-colors duration-state-change"
+                >
+                  <span data-i18n="estOptRailing" data-design-text-token="title-md" class="block font-body text-title-md">Stair / Balcony Railing</span>
+                  <span data-i18n="estOptRailingSub" data-design-text-token="body-sm" class="block font-body text-body-sm text-on-surface-muted">Interior &amp; exterior</span>
+                </button>
+                <button
+                  type="button"
+                  data-project-type="Structural Fabrication"
+                  class="est-type-btn text-left p-md rounded border border-steel-hairline bg-surface-elevated text-on-surface hover:border-primary transition-colors duration-state-change"
+                >
+                  <span data-i18n="estOptStructural" data-design-text-token="title-md" class="block font-body text-title-md">Structural Fabrication</span>
+                  <span data-i18n="estOptStructuralSub" data-design-text-token="body-sm" class="block font-body text-body-sm text-on-surface-muted">Beams &amp; commercial</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Linear Feet / Scope Slider + Input -->
+            <div class="flex flex-col gap-md p-lg rounded border border-steel-hairline bg-surface-elevated">
+              <div class="flex items-center justify-between gap-md">
+                <label for="est-feet-input" data-i18n="estScopeLabel" data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface">2. Linear Feet / Scope</label>
+                <div class="flex items-center gap-xs">
+                  <input
+                    id="est-feet-input"
+                    type="number"
+                    min="8"
+                    max="400"
+                    value="24"
+                    class="w-24 rounded border border-steel-hairline bg-surface px-sm py-xs font-mono text-mono-md text-amber-bright text-right tabular-nums focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none"
+                  >
+                  <span data-i18n="estUnit" data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface-muted">ft</span>
+                </div>
+              </div>
+              <input
+                id="est-feet-slider"
+                type="range"
+                min="8"
+                max="400"
+                value="24"
+                aria-label="Linear feet or scope"
+                class="w-full cursor-pointer"
+              >
+              <div class="flex justify-between font-mono text-label-sm text-on-surface-muted tabular-nums">
+                <span>8 ft</span>
+                <span>100 ft</span>
+                <span>250 ft</span>
+                <span>400 ft</span>
+              </div>
+            </div>
+
+            <!-- Optional Finish / Style Selector -->
+            <div class="flex flex-col gap-sm">
+              <label for="est-finish-select" data-i18n="estFinishLabel" data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface">3. Finish &amp; Architectural Style</label>
+              <select
+                id="est-finish-select"
+                class="w-full rounded border border-steel-hairline bg-surface-elevated px-md py-sm font-body text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none"
+              >
+                <option value="1.0" data-i18n="finStandard">Matte Satin Black — Clean Architectural Lines</option>
+                <option value="1.2" data-i18n="finCopper">Forged Bronze / Hand-Rubbed Copper Patina</option>
+                <option value="1.35" data-i18n="finOrnate">Custom Estate Scrollwork &amp; Heavy Plate Detail</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Right Column: Ballpark Estimate Card -->
+          <div class="lg:col-span-5 lg:sticky lg:top-24">
+            <article
+              data-component-id="card-action"
+              data-component-type="card"
+              data-component-variant="action"
+              class="rounded border border-forged-copper bg-surface-card p-xl flex flex-col gap-xl"
+            >
+              <header class="flex flex-col gap-xs border-b border-steel-hairline pb-lg">
+                <span data-i18n="estCardBadge" data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-amber-bright">Interactive Output</span>
+                <h3 data-i18n="estCardTitle" data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">
+                  Ballpark Estimate (Subject to On-Site Measurement)
+                </h3>
+              </header>
+
+              <div class="flex flex-col gap-lg">
+                <div class="flex flex-col gap-xs">
+                  <span data-i18n="estRangeLabel" data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">Estimated Investment Range</span>
+                  <p id="est-price-output" data-design-text-token="mono-lg" class="font-mono text-mono-lg text-amber-bright tabular-nums">$4,200 – $6,400</p>
+                </div>
+
+                <dl class="grid grid-cols-2 gap-md pt-md border-t border-steel-hairline">
+                  <div>
+                    <dt data-i18n="estSummaryTypeLabel" class="font-body text-body-sm text-on-surface-muted">Project Type</dt>
+                    <dd id="est-summary-type" class="font-body text-title-md text-on-surface">Custom Gate</dd>
+                  </div>
+                  <div>
+                    <dt data-i18n="estSummaryScopeLabel" class="font-body text-body-sm text-on-surface-muted">Scope</dt>
+                    <dd id="est-summary-scope" class="font-mono text-title-md text-on-surface tabular-nums">24 ft</dd>
+                  </div>
+                </dl>
+
+                <p data-i18n="estDisclaimer" data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted text-pretty">
+                  Final pricing depends on site grade, steel gauge, hardware, and concrete footing requirements verified during your Waller / Greater Houston site visit.
+                </p>
+              </div>
+
+              <footer class="pt-md border-t border-steel-hairline">
+                <button
+                  type="button"
+                  id="est-prefill-btn"
+                  data-component-id="button-primary"
+                  data-component-type="button"
+                  data-component-variant="primary"
+                  class="w-full inline-flex items-center justify-center gap-sm px-xl py-md rounded bg-primary text-on-primary font-body text-label-lg hover:bg-amber-bright focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-bright transition-colors duration-state-change ease-state-change"
+                >
+                  <span data-i18n="estPrefillBtn" data-design-text-token="label-lg">Use Estimate in Quote Form</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">south</span>
+                </button>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. OUR CRAFTSMANSHIP / PROCESS SECTION -->
+    <section id="process" class="bg-surface-elevated border-b border-steel-hairline py-section">
+      <div class="max-w-7xl mx-auto px-lg md:px-gutter">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-2xl items-center">
+          <!-- Left: Craftsmanship Photography -->
+          <div class="lg:col-span-5">
+            <div class="relative rounded border border-steel-hairline overflow-hidden bg-surface-card">
+              <img
+                src="./images/craftsmanship_process.jpg"
+                alt="Precision measurement and fabrication in the First Source Welding shop in Waller, TX"
+                class="w-full aspect-[4/3] object-cover"
+              >
+              <div class="p-lg border-t border-steel-hairline bg-surface">
+                <span data-i18n="procPhotoCaption" data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface-muted">
+                  34304 Rodeo Rd · Waller Fabrication Shop
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: 3-Step Precision Workflow -->
+          <div class="lg:col-span-7 flex flex-col gap-xl">
+            <div class="flex flex-col gap-sm">
+              <span data-i18n="procEyebrow" data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-amber-bright">Our Craftsmanship</span>
+              <h2 data-i18n="procTitle" data-design-text-token="display-lg" class="font-headline text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
+                Three-Step Precision Workflow
+              </h2>
+            </div>
+
+            <div class="flex flex-col divide-y divide-steel-hairline border-t border-b border-steel-hairline">
+              <!-- Step 01 -->
+              <div class="py-lg grid grid-cols-12 gap-md items-start">
+                <span class="col-span-2 font-mono text-mono-lg text-amber-bright tabular-nums">01</span>
+                <div class="col-span-10 flex flex-col gap-xs">
+                  <h3 data-i18n="step1Title" data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Consultation</h3>
+                  <p data-i18n="step1Desc" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted text-pretty">
+                    On-site measurement and design review at your property in Waller or Greater Houston to lock dimensions, swing clearances, and structural requirements.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Step 02 -->
+              <div class="py-lg grid grid-cols-12 gap-md items-start">
+                <span class="col-span-2 font-mono text-mono-lg text-amber-bright tabular-nums">02</span>
+                <div class="col-span-10 flex flex-col gap-xs">
+                  <h3 data-i18n="step2Title" data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Custom Fabrication</h3>
+                  <p data-i18n="step2Desc" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted text-pretty">
+                    Precision cutting, TIG and MIG welding, weld grinding, and protective finishing inside our Waller shop using heavy-gauge architectural steel.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Step 03 -->
+              <div class="py-lg grid grid-cols-12 gap-md items-start">
+                <span class="col-span-2 font-mono text-mono-lg text-amber-bright tabular-nums">03</span>
+                <div class="col-span-10 flex flex-col gap-xs">
+                  <h3 data-i18n="step3Title" data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Precision Installation</h3>
+                  <p data-i18n="step3Desc" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted text-pretty">
+                    Structural anchoring, plumb and level alignment, hardware calibration, and a complete final walkthrough with you on site.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. CONTACT & FREE QUOTE FORM + WALLER TX LOCATION CARD -->
+    <section id="contact" class="bg-surface border-b border-steel-hairline py-section">
+      <div class="max-w-7xl mx-auto px-lg md:px-gutter">
+        <div class="flex flex-col gap-sm mb-2xl max-w-2xl">
+          <span data-i18n="contactEyebrow" data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-amber-bright">Start Your Project</span>
+          <h2 data-i18n="contactTitle" data-design-text-token="display-lg" class="font-headline text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
+            Request a Free Quote
+          </h2>
+          <p data-i18n="contactSubtitle" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted text-pretty">
+            Tell us about your gate, fence, railing, or structural steel project. We will follow up to schedule an on-site measurement.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-2xl items-start">
+          <!-- Left: Free Quote Request Form -->
+          <div class="lg:col-span-7 rounded border border-steel-hairline bg-surface-elevated p-xl">
+            <form id="quote-form" class="flex flex-col gap-lg">
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-lg">
+                <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-xs">
+                  <span data-i18n="formNameLabel" data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface">Full Name</span>
+                  <input
+                    id="quote-name"
+                    type="text"
+                    required
+                    placeholder="Your name"
+                    class="w-full rounded border border-steel-hairline bg-surface px-md py-sm font-body text-body-md text-on-surface placeholder-on-surface-muted focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none"
+                  >
+                </label>
+
+                <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-xs">
+                  <span data-i18n="formPhoneLabel" data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface">Phone Number</span>
+                  <input
+                    id="quote-phone"
+                    type="tel"
+                    inputmode="tel"
+                    required
+                    placeholder="(713) 000-0000"
+                    class="w-full rounded border border-steel-hairline bg-surface px-md py-sm font-body text-body-md text-on-surface placeholder-on-surface-muted focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none"
+                  >
+                </label>
+              </div>
+
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-lg">
+                <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-xs">
+                  <span data-i18n="formEmailLabel" data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface">Email Address</span>
+                  <div class="relative flex items-center">
+                    <span aria-hidden="true" class="material-symbols-outlined text-title-md text-on-surface-muted absolute left-md pointer-events-none">mail</span>
+                    <input
+                      id="quote-email"
+                      type="email"
+                      inputmode="email"
+                      required
+                      placeholder="you@domain.com"
+                      class="w-full rounded border border-steel-hairline bg-surface pl-2xl pr-md py-sm font-body text-body-md text-on-surface placeholder-on-surface-muted focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none"
+                    >
+                  </div>
+                </label>
+
+                <label class="flex flex-col gap-xs">
+                  <span data-i18n="formServiceLabel" data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface">Service Type</span>
+                  <select
+                    id="quote-service"
+                    class="w-full rounded border border-steel-hairline bg-surface px-md py-sm font-body text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none"
+                  >
+                    <option value="Custom Wrought-Iron Gates">Custom Wrought-Iron Gates</option>
+                    <option value="Custom Metal Fences">Custom Metal Fences</option>
+                    <option value="Stair & Balcony Railings">Stair &amp; Balcony Railings</option>
+                    <option value="Structural & Commercial Steel Fabrication">Structural &amp; Commercial Steel Fabrication</option>
+                    <option value="Residential & Commercial Ironwork">Residential &amp; Commercial Ironwork</option>
+                    <option value="Mobile & Shop Welding">Mobile &amp; Shop Welding</option>
+                  </select>
+                </label>
+              </div>
+
+              <label class="flex flex-col gap-xs">
+                <span data-i18n="formDetailsLabel" data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface">Project Details</span>
+                <textarea
+                  id="quote-details"
+                  rows="4"
+                  placeholder="Share approximate dimensions, property location (Waller / Greater Houston), and any design preferences..."
+                  class="w-full rounded border border-steel-hairline bg-surface px-md py-sm font-body text-body-md text-on-surface placeholder-on-surface-muted focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none"
+                ></textarea>
+              </label>
+
+              <div class="flex flex-wrap items-center justify-between gap-md pt-sm">
+                <button
+                  type="submit"
+                  data-component-id="button-primary"
+                  data-component-type="button"
+                  data-component-variant="primary"
+                  class="inline-flex items-center justify-center gap-sm px-xl py-md rounded bg-primary text-on-primary font-body text-label-lg hover:bg-amber-bright focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-bright transition-colors duration-state-change ease-state-change"
+                >
+                  <span data-i18n="formSubmitBtn" data-design-text-token="label-lg">Send Quote Request</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">send</span>
+                </button>
+                <span data-i18n="formDirectNote" data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">
+                  Or call directly: (713) 805-3909
+                </span>
+              </div>
+            </form>
+
+            <!-- Confirmation State -->
+            <div id="quote-confirmation" hidden class="mt-lg rounded border border-success bg-surface p-lg flex items-start gap-md">
+              <span class="material-symbols-outlined text-title-lg text-success shrink-0" aria-hidden="true">check_circle</span>
+              <div class="flex flex-col gap-xs">
+                <h3 data-i18n="confirmTitle" class="font-headline text-headline-md text-on-surface">Quote Request Received</h3>
+                <p id="confirm-summary" class="font-body text-body-md text-on-surface-muted"></p>
+                <button type="button" id="quote-reset-btn" data-i18n="confirmAnother" class="self-start mt-xs font-body text-label-lg text-amber-bright hover:underline">
+                  Submit another request
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Waller, TX Shop Location Card -->
+          <aside
+            data-component-id="card-elevated"
+            data-component-type="card"
+            data-component-variant="elevated"
+            class="lg:col-span-5 rounded border border-steel-hairline bg-surface-card p-xl flex flex-col gap-xl"
+          >
+            <header class="flex flex-col gap-xs border-b border-steel-hairline pb-lg">
+              <span data-i18n="locEyebrow" data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-amber-bright">Shop &amp; Service Area</span>
+              <h3 data-i18n="locTitle" data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Waller, TX Fabrication Shop</h3>
+            </header>
+
+            <div class="flex flex-col gap-lg">
+              <div class="flex items-start gap-md">
+                <span class="material-symbols-outlined text-title-lg text-amber-bright shrink-0" aria-hidden="true">location_on</span>
+                <div class="flex flex-col gap-xs">
+                  <span data-i18n="locAddressLabel" class="font-body text-label-sm uppercase text-on-surface-muted">Shop Address</span>
+                  <p class="font-body text-body-md text-on-surface">34304 Rodeo Rd<br>Waller, TX 77484</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-md">
+                <span class="material-symbols-outlined text-title-lg text-amber-bright shrink-0" aria-hidden="true">call</span>
+                <div class="flex flex-col gap-xs">
+                  <span data-i18n="locPhoneLabel" class="font-body text-label-sm uppercase text-on-surface-muted">Phone</span>
+                  <a href="tel:+17138053909" class="font-mono text-title-md text-on-surface hover:text-amber-bright tabular-nums transition-colors duration-state-change">(713) 805-3909</a>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-md">
+                <span class="material-symbols-outlined text-title-lg text-amber-bright shrink-0" aria-hidden="true">mail</span>
+                <div class="flex flex-col gap-xs">
+                  <span data-i18n="locEmailLabel" class="font-body text-label-sm uppercase text-on-surface-muted">Email</span>
+                  <a href="mailto:1stsourcewelding@gmail.com" class="font-body text-body-md text-on-surface hover:text-amber-bright transition-colors duration-state-change">1stsourcewelding@gmail.com</a>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-md pt-md border-t border-steel-hairline">
+                <span class="material-symbols-outlined text-title-lg text-amber-bright shrink-0" aria-hidden="true">map</span>
+                <div class="flex flex-col gap-xs">
+                  <span data-i18n="locAreaLabel" class="font-body text-label-sm uppercase text-on-surface-muted">Service Territory</span>
+                  <p data-i18n="locAreaValue" class="font-body text-body-md text-on-surface-card">Waller &amp; Greater Houston Metro, TX</p>
+                </div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 7. CLEAN FOOTER -->
+  <footer class="bg-surface-elevated py-2xl">
+    <div class="max-w-7xl mx-auto px-lg md:px-gutter flex flex-col gap-xl">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-lg border-b border-steel-hairline pb-xl">
+        <div class="flex flex-col gap-xs">
+          <span class="font-headline text-headline-md text-on-surface">First Source Welding</span>
+          <span data-i18n="footerTagline" class="font-body text-body-sm text-on-surface-muted">34304 Rodeo Rd, Waller, TX 77484 · Waller &amp; Greater Houston Metro, TX</span>
+        </div>
+
+        <nav aria-label="Footer" class="flex flex-wrap items-center gap-lg">
+          <a href="#services" data-i18n="navServices" class="font-body text-body-sm text-on-surface-muted hover:text-on-surface">Services</a>
+          <a href="#estimator" data-i18n="navEstimator" class="font-body text-body-sm text-on-surface-muted hover:text-on-surface">Estimator</a>
+          <a href="#process" data-i18n="navProcess" class="font-body text-body-sm text-on-surface-muted hover:text-on-surface">Process</a>
+          <a href="#contact" data-i18n="navContact" class="font-body text-body-sm text-on-surface-muted hover:text-on-surface">Contact</a>
+          <a href="tel:+17138053909" class="font-mono text-body-sm text-amber-bright tabular-nums">(713) 805-3909</a>
+          <a href="mailto:1stsourcewelding@gmail.com" class="font-body text-body-sm text-on-surface-muted hover:text-on-surface">1stsourcewelding@gmail.com</a>
+        </nav>
+      </div>
+
+      <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-md">
+        <p data-i18n="footerCopy" class="font-body text-body-sm text-on-surface-muted">
+          &copy; 2026 First Source Welding. All rights reserved.
+        </p>
+        <span id="footer-lang-indicator" class="font-mono text-label-sm text-on-surface-muted uppercase">Language: EN</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- INTERACTIVE JS: EN/ES LANGUAGE SWITCHING, LIVE ESTIMATOR, QUOTE FORM -->
+  <script>
+    (function () {
+      var currentLang = 'en';
+      var selectedProjectType = 'Custom Gate';
+
+      var i18n = {
+        en: {
+          brandSub: 'Waller, TX',
+          navServices: 'Services',
+          navEstimator: 'Estimator',
+          navProcess: 'Process',
+          navContact: 'Contact',
+          heroBadge: 'Waller & Greater Houston, TX',
+          heroHeadline: 'Forged Ironwork & Custom Steel Fabrication',
+          heroSubheadline: 'Bespoke wrought-iron estate gates, architectural railings, perimeter fencing, and structural steel built to endure for Waller and Greater Houston properties.',
+          heroCtaPrimary: 'Request a Free Quote',
+          heroCtaSecondary: 'Estimate Your Project',
+          servicesEyebrow: 'Fabrication & Welding Capabilities',
+          servicesTitle: 'Architectural Metalwork Built for Texas',
+          servicesIntro: 'Serving homeowners, ranches, and commercial property owners across Waller and the Greater Houston Metro.',
+          svc1Tag: 'Estate & Ranch',
+          svc1Title: 'Custom Wrought-Iron Gates',
+          svc1Desc: 'Estate, ranch, and residential driveway gates engineered for structural rigidity, clean geometry, and lasting curb presence.',
+          svc2Tag: 'Perimeter & Security',
+          svc2Title: 'Custom Metal Fences',
+          svc2Desc: 'Perimeter, architectural, and security iron fencing tailored to property grade lines, masonry columns, and site layout.',
+          svc3Tag: 'Interior & Exterior',
+          svc3Title: 'Stair & Balcony Railings',
+          svc3Desc: 'Precision interior and exterior architectural metalwork with seamless mitered joints, forged pickets, and clean sightlines.',
+          svc4Tag: 'Commercial Steel',
+          svc4Title: 'Structural & Commercial Steel',
+          svc4Desc: 'Heavy structural beams, commercial stairs, mezzanines, and custom steel frames fabricated to exact project specifications.',
+          svc5Tag: 'Architectural Iron',
+          svc5Title: 'Residential & Commercial Ironwork',
+          svc5Desc: 'Bespoke steel doors, welded pergolas, entry canopies, and custom architectural ironwork designed around your elevation.',
+          svc6Tag: 'Field & Shop Craft',
+          svc6Title: 'Mobile & Shop Welding',
+          svc6Desc: 'On-site mobile field welding and precision shop fabrication across Waller and the Greater Houston Metro area.',
+          estEyebrow: 'Project Planning',
+          estTitle: 'Custom Project Estimator',
+          estSubtitle: 'Select your project type, scope, and finish to preview a ballpark investment range before scheduling your on-site measurement.',
+          estTypeLabel: '1. Project Type',
+          estOptGate: 'Custom Gate',
+          estOptGateSub: 'Estate & driveway',
+          estOptFence: 'Metal Fence',
+          estOptFenceSub: 'Perimeter & security',
+          estOptRailing: 'Stair / Balcony Railing',
+          estOptRailingSub: 'Interior & exterior',
+          estOptStructural: 'Structural Fabrication',
+          estOptStructuralSub: 'Beams & commercial',
+          estScopeLabel: '2. Linear Feet / Scope',
+          estUnit: 'ft',
+          estFinishLabel: '3. Finish & Architectural Style',
+          finStandard: 'Matte Satin Black — Clean Architectural Lines',
+          finCopper: 'Forged Bronze / Hand-Rubbed Copper Patina',
+          finOrnate: 'Custom Estate Scrollwork & Heavy Plate Detail',
+          estCardBadge: 'Interactive Output',
+          estCardTitle: 'Ballpark Estimate (Subject to On-Site Measurement)',
+          estRangeLabel: 'Estimated Investment Range',
+          estSummaryTypeLabel: 'Project Type',
+          estSummaryScopeLabel: 'Scope',
+          estDisclaimer: 'Final pricing depends on site grade, steel gauge, hardware, and concrete footing requirements verified during your Waller / Greater Houston site visit.',
+          estPrefillBtn: 'Use Estimate in Quote Form',
+          procPhotoCaption: '34304 Rodeo Rd · Waller Fabrication Shop',
+          procEyebrow: 'Our Craftsmanship',
+          procTitle: 'Three-Step Precision Workflow',
+          step1Title: 'Consultation',
+          step1Desc: 'On-site measurement and design review at your property in Waller or Greater Houston to lock dimensions, swing clearances, and structural requirements.',
+          step2Title: 'Custom Fabrication',
+          step2Desc: 'Precision cutting, TIG and MIG welding, weld grinding, and protective finishing inside our Waller shop using heavy-gauge architectural steel.',
+          step3Title: 'Precision Installation',
+          step3Desc: 'Structural anchoring, plumb and level alignment, hardware calibration, and a complete final walkthrough with you on site.',
+          contactEyebrow: 'Start Your Project',
+          contactTitle: 'Request a Free Quote',
+          contactSubtitle: 'Tell us about your gate, fence, railing, or structural steel project. We will follow up to schedule an on-site measurement.',
+          formNameLabel: 'Full Name',
+          formPhoneLabel: 'Phone Number',
+          formEmailLabel: 'Email Address',
+          formServiceLabel: 'Service Type',
+          formDetailsLabel: 'Project Details',
+          formSubmitBtn: 'Send Quote Request',
+          formDirectNote: 'Or call directly: (713) 805-3909',
+          confirmTitle: 'Quote Request Received',
+          confirmAnother: 'Submit another request',
+          locEyebrow: 'Shop & Service Area',
+          locTitle: 'Waller, TX Fabrication Shop',
+          locAddressLabel: 'Shop Address',
+          locPhoneLabel: 'Phone',
+          locEmailLabel: 'Email',
+          locAreaLabel: 'Service Territory',
+          locAreaValue: 'Waller & Greater Houston Metro, TX',
+          footerTagline: '34304 Rodeo Rd, Waller, TX 77484 · Waller & Greater Houston Metro, TX',
+          footerCopy: '© 2026 First Source Welding. All rights reserved.'
+        },
+        es: {
+          brandSub: 'Waller, TX',
+          navServices: 'Servicios',
+          navEstimator: 'Estimador',
+          navProcess: 'Proceso',
+          navContact: 'Contacto',
+          heroBadge: 'Waller y Gran Houston, TX',
+          heroHeadline: 'Herrería Forjada y Fabricación de Acero a Medida',
+          heroSubheadline: 'Portones de hierro forjado para haciendas y residencias, barandales arquitectónicos, cercas metálicas y acero estructural en Waller y el Gran Houston.',
+          heroCtaPrimary: 'Solicitar Cotización Gratis',
+          heroCtaSecondary: 'Estimar Tu Proyecto',
+          servicesEyebrow: 'Capacidades de Fabricación y Soldadura',
+          servicesTitle: 'Metalurgia Arquitectónica Hecha en Texas',
+          servicesIntro: 'Atendemos a propietarios residenciales, ranchos y propiedades comerciales en Waller y el área metropolitana de Houston.',
+          svc1Tag: 'Hacienda y Residencial',
+          svc1Title: 'Portones de Hierro Forjado',
+          svc1Desc: 'Portones para ranchos, haciendas y entradas residenciales diseñados con rigidez estructural, geometría limpia y presencia duradera.',
+          svc2Tag: 'Perímetro y Seguridad',
+          svc2Title: 'Cercas Metálicas a Medida',
+          svc2Desc: 'Cercas perimetrales, arquitectónicas y de seguridad adaptadas a los niveles del terreno, columnas de piedra y diseño del sitio.',
+          svc3Tag: 'Interior y Exterior',
+          svc3Title: 'Barandales de Escalera y Balcón',
+          svc3Desc: 'Herrería arquitectónica de precisión con uniones soldadas limpias, barrotes forjados y líneas visuales impecables.',
+          svc4Tag: 'Acero Comercial',
+          svc4Title: 'Acero Estructural y Comercial',
+          svc4Desc: 'Vigas estructurales, escaleras comerciales, mezzanines y marcos de acero fabricados según especificaciones exactas.',
+          svc5Tag: 'Hierro Arquitectónico',
+          svc5Title: 'Herrería Residencial y Comercial',
+          svc5Desc: 'Puertas de acero, pérgolas soldadas, marquesinas de entrada y herrería arquitectónica personalizada para tu propiedad.',
+          svc6Tag: 'Taller y Campo',
+          svc6Title: 'Soldadura Móvil y de Taller',
+          svc6Desc: 'Soldadura móvil en sitio y fabricación de precisión en nuestro taller en Waller y el área metropolitana de Houston.',
+          estEyebrow: 'Planificación de Proyecto',
+          estTitle: 'Estimador de Proyecto',
+          estSubtitle: 'Selecciona el tipo de proyecto, alcance y acabado para ver un rango estimado antes de agendar tu medición en sitio.',
+          estTypeLabel: '1. Tipo de Proyecto',
+          estOptGate: 'Portón a Medida',
+          estOptGateSub: 'Hacienda y entrada',
+          estOptFence: 'Cerca Metálica',
+          estOptFenceSub: 'Perímetro y seguridad',
+          estOptRailing: 'Barandal de Escalera / Balcón',
+          estOptRailingSub: 'Interior y exterior',
+          estOptStructural: 'Fabricación Estructural',
+          estOptStructuralSub: 'Vigas y comercial',
+          estScopeLabel: '2. Pies Lineales / Alcance',
+          estUnit: 'pies',
+          estFinishLabel: '3. Acabado y Estilo Arquitectónico',
+          finStandard: 'Negro Satinado Mate — Líneas Arquitectónicas',
+          finCopper: 'Bronce Forjado / Pátina de Cobre',
+          finOrnate: 'Volutas de Hacienda y Placa Gruesa',
+          estCardBadge: 'Cálculo Interactivo',
+          estCardTitle: 'Estimado Preliminar (Sujeto a Medición en Sitio)',
+          estRangeLabel: 'Rango de Inversión Estimado',
+          estSummaryTypeLabel: 'Tipo de Proyecto',
+          estSummaryScopeLabel: 'Alcance',
+          estDisclaimer: 'El precio final depende de la pendiente del terreno, calibre del acero, herrajes y zapatas de concreto verificados en tu visita en Waller / Houston.',
+          estPrefillBtn: 'Usar Estimado en el Formulario',
+          procPhotoCaption: '34304 Rodeo Rd · Taller de Fabricación en Waller',
+          procEyebrow: 'Nuestra Artesanía',
+          procTitle: 'Proceso de Precisión en Tres Pasos',
+          step1Title: 'Consulta',
+          step1Desc: 'Medición en sitio y revisión de diseño en tu propiedad en Waller o el Gran Houston para definir dimensiones y requerimientos estructurales.',
+          step2Title: 'Fabricación a Medida',
+          step2Desc: 'Corte de precisión, soldadura TIG/MIG, pulido de uniones y acabado protector en nuestro taller en Waller con acero de alto calibre.',
+          step3Title: 'Instalación de Precisión',
+          step3Desc: 'Anclaje estructural, nivelación a plomo, calibración de herrajes y recorrido final contigo en la obra.',
+          contactEyebrow: 'Comienza Tu Proyecto',
+          contactTitle: 'Solicita una Cotización Gratis',
+          contactSubtitle: 'Cuéntanos sobre tu portón, cerca, barandal o proyecto estructural. Te contactaremos para agendar una medición en sitio.',
+          formNameLabel: 'Nombre Completo',
+          formPhoneLabel: 'Teléfono',
+          formEmailLabel: 'Correo Electrónico',
+          formServiceLabel: 'Tipo de Servicio',
+          formDetailsLabel: 'Detalles del Proyecto',
+          formSubmitBtn: 'Enviar Solicitud',
+          formDirectNote: 'O llama directo: (713) 805-3909',
+          confirmTitle: 'Solicitud Recibida',
+          confirmAnother: 'Enviar otra solicitud',
+          locEyebrow: 'Taller y Área de Servicio',
+          locTitle: 'Taller en Waller, TX',
+          locAddressLabel: 'Dirección del Taller',
+          locPhoneLabel: 'Teléfono',
+          locEmailLabel: 'Correo',
+          locAreaLabel: 'Área de Cobertura',
+          locAreaValue: 'Waller y Área Metropolitana de Houston, TX',
+          footerTagline: '34304 Rodeo Rd, Waller, TX 77484 · Waller y Gran Houston, TX',
+          footerCopy: '© 2026 First Source Welding. Todos los derechos reservados.'
+        }
+      };
+
+      var rateMap = {
+        'Custom Gate': { base: 1400, perFt: 145, serviceValue: 'Custom Wrought-Iron Gates' },
+        'Metal Fence': { base: 650, perFt: 58, serviceValue: 'Custom Metal Fences' },
+        'Stair / Balcony Railing': { base: 900, perFt: 120, serviceValue: 'Stair & Balcony Railings' },
+        'Structural Fabrication': { base: 2200, perFt: 185, serviceValue: 'Structural & Commercial Steel Fabrication' }
+      };
+
+      var feetInput = document.getElementById('est-feet-input');
+      var feetSlider = document.getElementById('est-feet-slider');
+      var finishSelect = document.getElementById('est-finish-select');
+      var priceOutput = document.getElementById('est-price-output');
+      var summaryType = document.getElementById('est-summary-type');
+      var summaryScope = document.getElementById('est-summary-scope');
+      var typeBtns = document.querySelectorAll('.est-type-btn');
+
+      function formatUSD(n) {
+        var rounded = Math.round(n / 50) * 50;
+        return '$' + rounded.toLocaleString('en-US');
+      }
+
+      function updateEstimate() {
+        var feet = parseInt(feetInput.value, 10) || 24;
+        feet = Math.max(8, Math.min(400, feet));
+        var mult = parseFloat(finishSelect.value) || 1.0;
+        var cfg = rateMap[selectedProjectType] || rateMap['Custom Gate'];
+        var mid = (cfg.base + feet * cfg.perFt) * mult;
+        var low = mid * 0.85;
+        var high = mid * 1.18;
+
+        priceOutput.textContent = formatUSD(low) + ' – ' + formatUSD(high);
+
+        var typeLabels = {
+          en: selectedProjectType,
+          es: selectedProjectType === 'Custom Gate' ? 'Portón a Medida'
+            : selectedProjectType === 'Metal Fence' ? 'Cerca Metálica'
+            : selectedProjectType === 'Stair / Balcony Railing' ? 'Barandal'
+            : 'Fabricación Estructural'
+        };
+        summaryType.textContent = typeLabels[currentLang];
+        summaryScope.textContent = feet + (currentLang === 'es' ? ' pies' : ' ft');
+      }
+
+      typeBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          selectedProjectType = btn.getAttribute('data-project-type');
+          typeBtns.forEach(function (b) {
+            b.classList.remove('border-primary', 'bg-surface-card');
+            b.classList.add('border-steel-hairline', 'bg-surface-elevated');
+          });
+          btn.classList.remove('border-steel-hairline', 'bg-surface-elevated');
+          btn.classList.add('border-primary', 'bg-surface-card');
+          updateEstimate();
+        });
+      });
+
+      feetSlider.addEventListener('input', function () {
+        feetInput.value = feetSlider.value;
+        updateEstimate();
+      });
+
+      feetInput.addEventListener('input', function () {
+        var v = parseInt(feetInput.value, 10);
+        if (!isNaN(v)) {
+          feetSlider.value = Math.max(8, Math.min(400, v));
+          updateEstimate();
+        }
+      });
+
+      finishSelect.addEventListener('change', updateEstimate);
+
+      // Prefill quote form from estimator
+      document.getElementById('est-prefill-btn').addEventListener('click', function () {
+        var serviceSelect = document.getElementById('quote-service');
+        var detailsBox = document.getElementById('quote-details');
+        var cfg = rateMap[selectedProjectType] || rateMap['Custom Gate'];
+        serviceSelect.value = cfg.serviceValue;
+
+        var finishLabel = finishSelect.options[finishSelect.selectedIndex].textContent;
+        var summaryLine = (currentLang === 'es'
+          ? 'Estimado preliminar: '
+          : 'Ballpark Estimate: ')
+          + selectedProjectType + ' (' + feetInput.value + ' ft, ' + finishLabel + ') — ' + priceOutput.textContent;
+        detailsBox.value = summaryLine;
+
+        document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+      });
+
+      // Language Switcher (EN / ES)
+      function setLanguage(lang) {
+        currentLang = lang;
+        document.documentElement.lang = lang;
+        var dict = i18n[lang];
+        document.querySelectorAll('[data-i18n]').forEach(function (el) {
+          var key = el.getAttribute('data-i18n');
+          if (dict[key]) {
+            el.textContent = dict[key];
+          }
+        });
+
+        var enBtn = document.getElementById('lang-en-btn');
+        var esBtn = document.getElementById('lang-es-btn');
+        if (lang === 'en') {
+          enBtn.className = 'px-md py-xs rounded-full font-mono text-label-sm bg-primary text-on-primary transition-colors duration-state-change whitespace-nowrap';
+          esBtn.className = 'px-md py-xs rounded-full font-mono text-label-sm text-on-surface-muted hover:text-on-surface transition-colors duration-state-change whitespace-nowrap';
+          document.getElementById('footer-lang-indicator').textContent = 'Language: EN';
+        } else {
+          esBtn.className = 'px-md py-xs rounded-full font-mono text-label-sm bg-primary text-on-primary transition-colors duration-state-change whitespace-nowrap';
+          enBtn.className = 'px-md py-xs rounded-full font-mono text-label-sm text-on-surface-muted hover:text-on-surface transition-colors duration-state-change whitespace-nowrap';
+          document.getElementById('footer-lang-indicator').textContent = 'Idioma: ES';
+        }
+        updateEstimate();
+      }
+
+      document.getElementById('lang-en-btn').addEventListener('click', function () { setLanguage('en'); });
+      document.getElementById('lang-es-btn').addEventListener('click', function () { setLanguage('es'); });
+
+      // Quote Form Submission Feedback
+      var quoteForm = document.getElementById('quote-form');
+      var quoteConfirm = document.getElementById('quote-confirmation');
+      var confirmSummary = document.getElementById('confirm-summary');
+
+      quoteForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var name = document.getElementById('quote-name').value.trim();
+        var service = document.getElementById('quote-service').value;
+        confirmSummary.textContent = currentLang === 'es'
+          ? 'Gracias, ' + name + '. Recibimos tu solicitud para "' + service + '" y nos comunicaremos pronto desde Waller, TX.'
+          : 'Thank you, ' + name + '. We received your request for "' + service + '" and will follow up from our Waller, TX shop.';
+        quoteForm.hidden = true;
+        quoteConfirm.hidden = false;
+      });
+
+      document.getElementById('quote-reset-btn').addEventListener('click', function () {
+        quoteForm.reset();
+        quoteConfirm.hidden = true;
+        quoteForm.hidden = false;
+      });
+
+      updateEstimate();
+    })();
+  </script>
+
+  <script id="scroll-reveal-script">
+    (function () {
+      const targets = document.querySelectorAll('section, footer, article');
+      if (!targets.length || !('IntersectionObserver' in window)) return;
+      document.documentElement.classList.add('reveal-ready');
+      targets.forEach((el, idx) => {
+        if (idx === 0) return; // keep hero immediately visible
+        el.setAttribute('data-reveal', '');
+      });
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-revealed');
+            io.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+      document.querySelectorAll('[data-reveal]').forEach((el) => {
+        const rect = el.getBoundingClientRect();
+        if (rect.top < window.innerHeight * 0.95) {
+          el.classList.add('is-revealed');
+        } else {
+          io.observe(el);
+        }
+      });
+    })();
+  </script>
+
+</body>
+</html>
